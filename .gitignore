@@ -1,0 +1,26 @@
+# Gradle / Android build output
+.gradle/
+build/
+/app/build/
+out/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# User-specific / IDE files
+*.iml
+.idea/
+.vscode/
+local.properties
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keys & secrets (never commit signing material)
+*.jks
+*.keystore
+key.properties
